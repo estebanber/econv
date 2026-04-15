@@ -1,0 +1,2 @@
+[console_scripts]
+econv = econv.cli:main
